@@ -7,3 +7,5 @@ Here is my documentation.
 |col1|col2|col3|
 ...|...|...
 |col1txt|col2txt|col3txt|
+
+![brainie](https://github.com/kitturS/UserAssistance_Shraddha/blob/main/brainimage.jpg)
